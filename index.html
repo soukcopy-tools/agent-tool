@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولد تعليمات وكيل الذكاء الاصطناعي | AI Agent Task Brief Generator</title>
+<meta name="description" content="أداة مجانية لكتابة ملف مهمة واضح لوكيل ذكاء اصطناعي: الهدف والسياق والقيود وصيغة المخرجات ومعايير النجاح والتحقق، مع نسخ وتنزيل Markdown وJSON.">
+<meta name="keywords" content="مولد تعليمات وكيل ذكاء اصطناعي, كتابة مهام للوكيل, برومبت وكيل, AI agent task brief generator, agent instructions generator, prompt builder for AI agents, task brief template, agent workflow">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مولد تعليمات وكيل الذكاء الاصطناعي | AI Agent Task Brief Generator">
+<meta property="og:description" content="حوّل فكرتك إلى مهمة واضحة لأي وكيل ذكاء اصطناعي: هدف، سياق، قيود، مخرجات، وتحقق. مجاني وبدون تسجيل.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"AI Agent Task Brief Generator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free tool to write a clear task brief for an AI agent with goal, context, constraints, output format, success criteria and verification."}
+</script>
+<style>
+:root{--bg:#eef2f1;--card:#fff;--ink:#12302b;--mute:#566e69;--line:#cddad6;--good:#0b7a53;--warn:#9a6a00;--bad:#b3362b;--accent:#0b7a53;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a18;--card:#162724;--ink:#e6f1ee;--mute:#9db5af;--line:#2c433e;--good:#4fd1a0;--warn:#ffcf6b;--bad:#ff8a7d;--accent:#4fd1a0;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+main{max-width:1080px;margin:0 auto;padding:24px 16px 48px}h1{font-size:clamp(26px,4vw,40px);line-height:1.25;margin:8px 0}h2{margin-top:0}.sub{color:var(--mute);max-width:760px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+label{display:block;font-weight:700;margin:14px 0 6px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}textarea{min-height:76px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+.check{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:8px 0}.check input{width:auto;margin-top:7px}
+button{border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;background:var(--accent);color:#fff}@media(prefers-color-scheme:dark){button{color:#06251b}}
+button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;max-height:560px;overflow:auto;direction:rtl;text-align:right}
+pre.en{direction:ltr;text-align:left}.score{font-size:28px;font-weight:800}.muted{color:var(--mute)}.warn{color:var(--warn)}.bad{color:var(--bad)}.good{color:var(--good)}ul{padding-inline-start:22px}details{margin-top:10px}summary{cursor:pointer;font-weight:700}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<span class="badge">مجاني • بدون تسجيل • يشتغل على جهازك</span>
+<h1>مولد تعليمات وكيل الذكاء الاصطناعي</h1>
+<p class="sub">حوّل الفكرة العامة إلى ملف مهمة واضح: الهدف، السياق، المدخلات، القيود، صيغة المخرجات، معايير النجاح، وخطوات التحقق. مناسب لأي وكيل أو مساعد ذكاء اصطناعي، من غير ما تبعت بياناتك لأي خادم.</p>
+
+<div class="grid">
+<section class="card" aria-label="بيانات المهمة">
+<h2>بيانات المهمة</h2>
+<label for="preset">قالب بداية</label>
+<select id="preset">
+<option value="research">بحث ومقارنة</option>
+<option value="content">محتوى وتسويق</option>
+<option value="seller">بائع ومنتج</option>
+<option value="code">مراجعة كود</option>
+<option value="data">تلخيص بيانات</option>
+<option value="custom">مخصص</option>
+</select>
+
+<label for="title">عنوان المهمة</label>
+<input id="title" value="مقارنة أدوات كتابة وصف المنتجات للبائعين">
+<label for="goal">الهدف النهائي *</label>
+<textarea id="goal">اختيار 3 أدوات مناسبة لبائع صغير، مع سبب واضح لكل اختيار وتكلفة البداية.</textarea>
+<label for="context">السياق</label>
+<textarea id="context">بائع فردي في مصر يبيع منتجات رقمية لعملاء خارج مصر، ويحتاج حلًا بسيطًا منخفض التكلفة.</textarea>
+<label for="inputs">المدخلات والمصادر المسموحة</label>
+<textarea id="inputs">صفحات الأسعار الرسمية، وثائق المنتج، ومراجعات مستقلة حديثة. اذكر رابط كل مصدر.</textarea>
+<label for="constraints">القيود</label>
+<textarea id="constraints">لا تتجاوز ميزانية بداية 20 دولارًا شهريًا. لا تخترع أسعارًا أو نتائج. وضّح حدود كل معلومة.</textarea>
+<label for="forbidden">الممنوعات</label>
+<textarea id="forbidden">لا تنسخ محتوى أو كود مشروع آخر، ولا ترسل رسائل، ولا تنشر، ولا تشتري، ولا تستخدم بيانات دخول.</textarea>
+
+<div class="row">
+<div><label for="language">لغة المخرجات</label>
+<select id="language"><option value="ar">العربية</option><option value="en">English</option></select></div>
+<div><label for="format">صيغة المخرجات</label>
+<select id="format"><option>ملخص تنفيذي + جدول مقارنة + توصية</option><option>قائمة خطوات مرتبة</option><option>تقرير قصير بعناوين</option><option>JSON منظم</option><option>مسودة جاهزة للنسخ</option></select></div>
+</div>
+<div class="row">
+<div><label for="tone">الأسلوب</label>
+<select id="tone"><option>واضح ومباشر</option><option>ودود وبسيط</option><option>رسمي</option><option>تسويقي بدون مبالغة</option></select></div>
+<div><label for="length">طول المخرجات</label>
+<select id="length"><option>قصير: حتى 500 كلمة</option><option>متوسط: 500–1000 كلمة</option><option>مفصل: أكثر من 1000 كلمة</option></select></div>
+</div>
+
+<label for="success">معايير النجاح</label>
+<textarea id="success">3 اختيارات حقيقية، سعر ومصدر لكل اختيار، مقارنة عادلة، وتوصية واحدة بأسباب.</textarea>
+<label for="verify">التحقق قبل التسليم</label>
+<textarea id="verify">راجع الروابط والأسعار وتاريخ المعلومات، وتأكد أن كل ادعاء له مصدر وأن التوصية تناسب القيود.</textarea>
+
+<h3>بوابات موافقة الإنسان</h3>
+<label class="check"><input type="checkbox" id="gateSpend" checked> اطلب موافقة قبل أي دفع أو شراء</label>
+<label class="check"><input type="checkbox" id="gateSend" checked> اطلب موافقة قبل إرسال رسالة أو نشر محتوى</label>
+<label class="check"><input type="checkbox" id="gateDelete" checked> اطلب موافقة قبل الحذف أو تغيير إعدادات مهمة</label>
+<label class="check"><input type="checkbox" id="gateLogin" checked> لا تطلب أو تستخدم كلمات سر أو أكواد تحقق في المحادثة</label>
+
+<div class="actions">
+<button id="generate" type="button">توليد ملف المهمة</button>
+<button id="example" class="secondary" type="button">إرجاع المثال</button>
+</div>
+</section>
+
+<section class="card" aria-label="النتيجة">
+<h2>النتيجة</h2>
+<p><span class="score" id="score">–</span> <span class="muted">/ 100 وضوح المهمة</span></p>
+<div id="issues" aria-live="polite"></div>
+<pre id="output">اضغط «توليد ملف المهمة».</pre>
+<div class="actions">
+<button id="copy" type="button">نسخ Markdown</button>
+<button id="downloadMd" class="secondary" type="button">تنزيل .md</button>
+<button id="downloadJson" class="secondary" type="button">تنزيل .json</button>
+</div>
+<p class="muted">درجة الوضوح إرشادية لاكتشاف النواقص، وليست ضمانًا لجودة نتيجة الوكيل.</p>
+</section>
+</div>
+
+<section class="card">
+<h2>إزاي تستخدمها؟</h2>
+<ol>
+<li>اكتب الهدف كنتيجة قابلة للقياس، مش كموضوع عام.</li>
+<li>حدد المصادر المسموحة والقيود والممنوعات قبل ما الوكيل يبدأ.</li>
+<li>انسخ ملف المهمة لأي وكيل، وراجع النتيجة بنفس معايير النجاح والتحقق.</li>
+</ol>
+<h2>استخدام مسؤول</h2>
+<p>احترم شروط أي موقع أو منصة، ولا تستخدم الأداة للإزعاج أو النسخ أو انتحال شخصية أو تجاوز حدود الاستخدام. خليك أنت صاحب القرار في الدفع والنشر والإرسال والحذف والبيانات الحساسة.</p>
+<details><summary>هل الأداة مرتبطة بمنصة معينة؟</summary><p>لا. الناتج نص Markdown أو JSON عام يصلح لأي وكيل أو مساعد يقبل تعليمات مكتوبة.</p></details>
+<details><summary>هل بياناتي بتتبعت لخادم؟</summary><p>لا. كل الحسابات والتوليد بيحصلوا داخل متصفحك، ومفيش حساب أو تتبع داخل هذه الصفحة.</p></details>
+<details><summary>إيه الفرق بين الهدف ومعيار النجاح؟</summary><p>الهدف هو النتيجة المطلوبة، ومعيار النجاح هو الدليل اللي هتعرف بيه إن النتيجة اكتملت فعلًا.</p></details>
+</section>
+</main>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const clean = v => String(v || "").trim().replace(/\s+\n/g, "\n");
+const lines = v => clean(v).split(/\n+/).map(s => s.trim()).filter(Boolean);
+function slugify(text) {
+  const s = clean(text).toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]+/g, "-").replace(/^-+|-+$/g, "");
+  return s || "agent-task-brief";
+}
+function gates(data, lang) {
+  const ar = {
+    spend: "اطلب موافقة صريحة قبل أي دفع أو شراء.",
+    send: "اطلب موافقة صريحة قبل إرسال رسالة أو نشر محتوى.",
+    del: "اطلب موافقة صريحة قبل الحذف أو تغيير إعدادات مهمة.",
+    login: "لا تطلب أو تستخدم كلمات سر أو أكواد تحقق في المحادثة."
+  };
+  const en = {
+    spend: "Ask for explicit approval before any payment or purchase.",
+    send: "Ask for explicit approval before sending a message or publishing content.",
+    del: "Ask for explicit approval before deleting anything or changing important settings.",
+    login: "Do not request or use passwords or verification codes in chat."
+  };
+  const t = lang === "en" ? en : ar, out = [];
+  if (data.gateSpend) out.push(t.spend);
+  if (data.gateSend) out.push(t.send);
+  if (data.gateDelete) out.push(t.del);
+  if (data.gateLogin) out.push(t.login);
+  return out;
+}
+function scoreBrief(data) {
+  const fields = ["title","goal","context","inputs","constraints","forbidden","success","verify"];
+  let score = 0; const issues = [];
+  for (const f of fields) {
+    const len = clean(data[f]).length;
+    if (len >= 40) score += 12;
+    else if (len >= 12) score += 8;
+    else if (len > 0) score += 4;
+    else issues.push(f);
+  }
+  if (data.format) score += 2;
+  if (data.tone) score += 1;
+  if (data.length) score += 1;
+  return {score: Math.min(100, score), issues};
+}
+function buildBrief(data) {
+  const lang = data.language === "en" ? "en" : "ar";
+  const g = gates(data, lang);
+  if (lang === "en") {
+    return [
+      "# Agent Task Brief: " + (clean(data.title) || "Untitled task"),
+      "", "## Goal", clean(data.goal) || "Not specified.",
+      "", "## Context", clean(data.context) || "Not specified.",
+      "", "## Allowed inputs and sources", clean(data.inputs) || "Use only sources provided by the user.",
+      "", "## Constraints", clean(data.constraints) || "None specified.",
+      "", "## Forbidden actions", clean(data.forbidden) || "Do not copy another project, spam, impersonate, or bypass platform rules.",
+      "", "## Output requirements",
+      "- Format: " + clean(data.format),
+      "- Tone: " + clean(data.tone),
+      "- Length: " + clean(data.length),
+      "- Language: English",
+      "", "## Success criteria", clean(data.success) || "The goal is met and evidence is shown.",
+      "", "## Verification before delivery", clean(data.verify) || "Check facts, links, calculations, and constraint compliance.",
+      "", "## Human approval gates",
+      ...(g.length ? g.map(x => "- " + x) : ["- None selected."]),
+      "", "## Working rules",
+      "- State uncertainty plainly; do not invent facts, prices, sources, or results.",
+      "- Respect the terms of every platform you use.",
+      "- If a required detail is missing and changes the outcome, ask one focused question; otherwise proceed with the safest reasonable assumption and state it."
+    ].join("\n");
+  }
+  return [
+    "# ملف مهمة وكيل: " + (clean(data.title) || "مهمة بدون عنوان"),
+    "", "## الهدف", clean(data.goal) || "غير محدد.",
+    "", "## السياق", clean(data.context) || "غير محدد.",
+    "", "## المدخلات والمصادر المسموحة", clean(data.inputs) || "استخدم فقط المصادر التي يقدمها المستخدم.",
+    "", "## القيود", clean(data.constraints) || "لا توجد قيود محددة.",
+    "", "## الممنوعات", clean(data.forbidden) || "لا تنسخ مشروعًا آخر، ولا ترسل إزعاجًا، ولا تنتحل شخصية، ولا تتجاوز قواعد المنصات.",
+    "", "## متطلبات المخرجات",
+    "- الصيغة: " + clean(data.format),
+    "- الأسلوب: " + clean(data.tone),
+    "- الطول: " + clean(data.length),
+    "- اللغة: العربية",
+    "", "## معايير النجاح", clean(data.success) || "تحقق الهدف مع عرض دليل واضح.",
+    "", "## التحقق قبل التسليم", clean(data.verify) || "راجع الحقائق والروابط والحسابات والالتزام بالقيود.",
+    "", "## بوابات موافقة الإنسان",
+    ...(g.length ? g.map(x => "- " + x) : ["- لم يتم اختيار بوابات."]),
+    "", "## قواعد العمل",
+    "- اذكر عدم اليقين بوضوح؛ لا تخترع حقائق أو أسعارًا أو مصادر أو نتائج.",
+    "- احترم شروط كل منصة تستخدمها.",
+    "- إذا نقص تفصيل يغيّر النتيجة، اسأل سؤالًا واحدًا مركزًا؛ وإلا تابع بأكثر افتراض معقول أمانًا واذكره."
+  ].join("\n");
+}
+function collect() {
+  return {
+    title: $("title").value, goal: $("goal").value, context: $("context").value,
+    inputs: $("inputs").value, constraints: $("constraints").value, forbidden: $("forbidden").value,
+    language: $("language").value, format: $("format").value, tone: $("tone").value, length: $("length").value,
+    success: $("success").value, verify: $("verify").value,
+    gateSpend: $("gateSpend").checked, gateSend: $("gateSend").checked,
+    gateDelete: $("gateDelete").checked, gateLogin: $("gateLogin").checked
+  };
+}
+const fieldNames = {title:"عنوان المهمة",goal:"الهدف",context:"السياق",inputs:"المدخلات والمصادر",constraints:"القيود",forbidden:"الممنوعات",success:"معايير النجاح",verify:"التحقق"};
+let current = "", currentData = null;
+function render() {
+  currentData = collect();
+  current = buildBrief(currentData);
+  const result = scoreBrief(currentData);
+  $("score").textContent = result.score;
+  $("output").textContent = current;
+  $("output").classList.toggle("en", currentData.language === "en");
+  const box = $("issues"); box.textContent = "";
+  const p = document.createElement("p");
+  if (!clean(currentData.goal)) { p.className = "bad"; p.textContent = "الهدف مطلوب قبل إرسال المهمة للوكيل."; }
+  else if (result.issues.length) { p.className = "warn"; p.textContent = "ناقص أو قصير: " + result.issues.map(x => fieldNames[x]).join("، ") + "."; }
+  else { p.className = "good"; p.textContent = "الملف مكتمل من حيث الحقول الأساسية."; }
+  box.appendChild(p);
+}
+function download(name, content, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([content], {type}));
+  a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 500);
+}
+const presets = {
+  research: ["بحث ومقارنة موثقة","الوصول إلى توصية واحدة مدعومة بمصادر حديثة.","قرار شراء أو اختيار أداة بميزانية محدودة.","المصادر الرسمية والمراجعات المستقلة، مع روابط وتواريخ.","لا تخترع أرقامًا، ووضّح ما لم يتم التحقق منه.","لا تنسخ محتوى آخرين أو تنشر أو تشتري بدون موافقة.","توصية واضحة ومقارنة عادلة ومصدر لكل ادعاء مهم.","افتح الروابط وراجع الأسعار والتواريخ قبل التسليم."],
+  content: ["خطة محتوى أسبوعية","إنتاج أفكار ومسودات جاهزة للنشر بعد مراجعة الإنسان.","جمهور محدد وقناة واحدة ورسالة أساسية واحدة.","الموضوعات والروابط التي يقدمها المستخدم فقط.","لا وعود مضللة ولا نسخ من منافس.","لا تنشر أو ترسل بدون موافقة.","عناوين وخطافات ومسودات بصيغة موحدة ودعوة إجراء واحدة.","راجع الحقائق والحقوق والأسلوب قبل التسليم."],
+  seller: ["تحسين صفحة منتج","كتابة عنوان ووصف يساعدان العميل على فهم الفائدة واتخاذ قرار.","منتج رقمي أو مادي لجمهور محدد وسعر معروف.","مواصفات المنتج الحقيقية وصور أو ملفات يقدمها البائع.","لا تدّعِ مبيعات أو تقييمات غير موجودة.","لا تستخدم علامات تجارية أو صورًا لا تملك حقها.","عنوان ووصف ونقاط فائدة وأسئلة شائعة جاهزة للنسخ.","طابق كل ادعاء مع المواصفات وراجع الكلمات المفتاحية بدون حشو."],
+  code: ["مراجعة كود آمنة","اكتشاف الأخطاء والمخاطر واقتراح إصلاحات صغيرة قابلة للاختبار.","مشروع قائم لا يجب كسر سلوكه الحالي.","الملفات ورسائل الخطأ ونتائج الاختبارات المقدمة.","لا تغيّر واجهات عامة بدون سبب وموافقة.","لا تكشف أسرارًا ولا تنفذ أوامر مدمرة.","قائمة مشاكل مرتبة بالخطورة مع موضع كل مشكلة وإصلاح مقترح.","شغّل الاختبارات المتاحة أو اذكر بوضوح ما لم يتم اختباره."],
+  data: ["تلخيص بيانات واتخاذ قرار","تحويل البيانات إلى نتائج وقرار تالي واضح.","بيانات تشغيل أو مبيعات لفترة محددة.","الملف أو الجدول المقدم فقط، مع تعريف كل عمود.","لا تستنتج علاقة سببية من ارتباط وحده.","لا تشارك بيانات شخصية أو حساسة خارج المهمة.","أهم النتائج والأرقام الداعمة والمخاطر والخطوة التالية.","أعد حساب الإجماليات وراجع القيم الشاذة والمفقودة."]
+};
+function applyPreset(name) {
+  const p = presets[name]; if (!p) return;
+  ["title","goal","context","inputs","constraints","forbidden","success","verify"].forEach((id,i) => $(id).value = p[i]);
+  render();
+}
+$("preset").addEventListener("change", e => applyPreset(e.target.value));
+$("generate").addEventListener("click", render);
+$("example").addEventListener("click", () => location.reload());
+$("copy").addEventListener("click", async () => {
+  render();
+  try { await navigator.clipboard.writeText(current); $("copy").textContent = "اتنسخ ✓"; }
+  catch { $("copy").textContent = "انسخ يدويًا من النتيجة"; }
+  setTimeout(() => $("copy").textContent = "نسخ Markdown", 1800);
+});
+$("downloadMd").addEventListener("click", () => { render(); download(slugify(currentData.title) + ".md", current, "text/markdown;charset=utf-8"); });
+$("downloadJson").addEventListener("click", () => { render(); download(slugify(currentData.title) + ".json", JSON.stringify({brief: currentData, markdown: current, clarityScore: scoreBrief(currentData).score}, null, 2), "application/json;charset=utf-8"); });
+document.querySelectorAll("input,textarea,select").forEach(el => el.addEventListener("input", render));
+render();
+</script>
+<script data-goatcounter="https://soukcopy-tools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
